@@ -1,0 +1,201 @@
+/*
+ * Design System — Task List Manager (Projeto Stitch)
+ * Temas: Obsidian (Escuro) padrão + Luminous Precision (Claro)
+ */
+
+:root {
+  /* === Primária (Violeta) === */
+  --color-primary: #a78bfa;
+  --color-primary-hover: #8b5cf6;
+  --color-primary-active: #7c3aed;
+  --color-primary-fixed: #ede9fe;
+  --color-primary-fixed-dim: #c4b5fd;
+  --color-on-primary: #0a0012;
+
+  /* === Secundária === */
+  --color-secondary: #71717a;
+  --color-secondary-container: #27272a;
+  --color-on-secondary: #09090b;
+  --color-on-secondary-container: #a1a1aa;
+
+  /* === Terciária (Esmeralda — Sucesso) === */
+  --color-success: #34d399;
+  --color-success-bg: #065f46;
+  --color-on-success: #001a12;
+  --color-on-success-container: #bbf7d0;
+
+  /* === Destrutiva (Erro) === */
+  --color-destructive: #ef4444;
+  --color-destructive-hover: #dc2626;
+  --color-destructive-active: #b91c1c;
+  --color-destructive-bg: #3b1111;
+  --color-on-destructive: #1a0000;
+  --color-on-destructive-container: #fca5a5;
+
+  /* === Fundo e Superfície (Obsidian Escuro) === */
+  --color-bg: #09090b;
+  --color-bg-elevated: #0c0c0f;
+
+  --color-surface: #0c0c0f;
+  --color-surface-dim: #0c0c0f;
+  --color-surface-bright: #18181b;
+  --color-surface-container: #121215;
+  --color-surface-container-low: #0f0f12;
+  --color-surface-container-lowest: #09090b;
+  --color-surface-container-high: #18181b;
+  --color-surface-container-highest: #1e1e22;
+  --color-surface-variant: #18181b;
+  --color-surface-tint: #a78bfa;
+
+  --color-bg-overlay: rgba(0, 0, 0, 0.6);
+
+  /* === Texto === */
+  --color-text: #fafafa;
+  --color-text-secondary: #a1a1aa;
+  --color-text-inverse: #09090b;
+
+  /* === Bordas e Contornos === */
+  --color-border: #27272a;
+  --color-border-subtle: #1e1e22;
+  --color-outline: #52525b;
+  --color-outline-variant: #27272a;
+
+  /* === Inverso === */
+  --color-inverse-surface: #fafafa;
+  --color-inverse-on-surface: #09090b;
+  --color-inverse-primary: #5b21b6;
+
+  /* === Tipografia === */
+  --font-family: "Geist", system-ui, -apple-system, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+
+  /* === Espaçamento (base de 4px) === */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* === Sombras (mínimas — bordas sobre sombras) === */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.15);
+  --shadow-md: 0 4px 8px -2px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 8px 16px -4px rgba(0, 0, 0, 0.25);
+  --shadow-xl: 0 16px 32px -8px rgba(0, 0, 0, 0.3);
+
+  /* === Raio de borda (ROUND_EIGHT padrão) === */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* === Anel de Foco (spec do Stitch) === */
+  --focus-ring: 2px solid #a78bfa;
+  --focus-ring-offset: 2px;
+
+  /* === Transições === */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+}
+
+/* === Tema Claro: Luminous Precision === */
+[data-theme="light"] {
+  --color-primary: #674bb5;
+  --color-primary-hover: #5638a0;
+  --color-primary-active: #4f319c;
+  --color-primary-fixed: #e8ddff;
+  --color-primary-fixed-dim: #cebdff;
+  --color-primary-container: #a78bfa;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #3c1989;
+
+  --color-secondary: #5f5e60;
+  --color-secondary-container: #e5e1e4;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #656466;
+
+  --color-success: #6a5f00;
+  --color-success-bg: #f8e454;
+  --color-on-success: #ffffff;
+  --color-on-success-container: #3b3500;
+
+  --color-destructive: #ba1a1a;
+  --color-destructive-hover: #9e1515;
+  --color-destructive-active: #820f0f;
+  --color-destructive-bg: #ffdad6;
+  --color-on-destructive: #ffffff;
+  --color-on-destructive-container: #93000a;
+
+  --color-bg: #f9f9f9;
+  --color-bg-elevated: #f3f3f3;
+
+  --color-surface: #f9f9f9;
+  --color-surface-dim: #dadada;
+  --color-surface-bright: #f9f9f9;
+  --color-surface-container: #eeeeee;
+  --color-surface-container-low: #f3f3f3;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #e8e8e8;
+  --color-surface-container-highest: #e2e2e2;
+  --color-surface-variant: #e2e2e2;
+  --color-surface-tint: #674bb5;
+
+  --color-bg-overlay: rgba(0, 0, 0, 0.15);
+
+  --color-text: #1a1c1c;
+  --color-text-secondary: #494552;
+  --color-text-inverse: #f0f1f1;
+
+  --color-border: #e4e4e7;
+  --color-border-subtle: #e8e8e8;
+  --color-outline: #7a7583;
+  --color-outline-variant: #cac4d4;
+
+  --color-inverse-surface: #2f3131;
+  --color-inverse-on-surface: #f0f1f1;
+  --color-inverse-primary: #cebdff;
+
+  --font-family: "Inter", system-ui, -apple-system, sans-serif;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 20px -3px rgba(0, 0, 0, 0.06),
+    0 4px 8px -4px rgba(0, 0, 0, 0.03);
+  --shadow-xl: 0 10px 30px rgba(0, 0, 0, 0.04);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+}
+
+/* === Reset Global e Base === */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-normal);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

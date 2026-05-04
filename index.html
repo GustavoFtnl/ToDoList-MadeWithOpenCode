@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task List Manager</title>
+  <link rel="stylesheet" href="styles/design-system.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/animations.css">
+  <link rel="stylesheet" href="styles/accessibility.css">
+  <link rel="stylesheet" href="styles/layout.css">
+</head>
+<body>
+  <a href="#todo-list" class="skip-link">Pular para a lista de tarefas</a>
+
+  <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+    <span id="theme-label">Claro</span>
+  </button>
+
+  <main class="app-container">
+    <header class="app-header">
+      <h1>Tarefas</h1>
+      <p>Gerencie suas tarefas com foco e clareza</p>
+    </header>
+
+    <section class="input-section" aria-labelledby="input-heading">
+      <h2 id="input-heading" class="sr-only">Adicionar tarefa</h2>
+      <div id="todo-input"></div>
+    </section>
+
+    <section class="filter-section" aria-labelledby="filter-heading">
+      <h2 id="filter-heading" class="sr-only">Filtros</h2>
+      <div id="todo-filter"></div>
+    </section>
+
+    <section class="list-section" aria-labelledby="list-heading">
+      <h2 id="list-heading" class="sr-only">Lista de tarefas</h2>
+      <div id="todo-list" role="region" aria-live="polite"></div>
+    </section>
+
+    <footer class="footer-section">
+      <span id="todo-counter" aria-live="polite">0 tarefas ativas</span>
+      <button id="btn-clear-completed" class="btn-destructive" style="display: none;">
+        Limpar completadas
+      </button>
+    </footer>
+  </main>
+
+  <script src="js/app.js" type="module"></script>
+</body>
+</html>

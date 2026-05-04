@@ -1,0 +1,101 @@
+/* === Acessibilidade === */
+
+/* Anéis de foco — sempre visíveis, alto contraste */
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
+}
+
+/* Link de pulo para usuários de teclado */
+.skip-link {
+  position: absolute;
+  top: -48px;
+  left: var(--space-4);
+  padding: var(--space-2) var(--space-4);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  z-index: 1000;
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: var(--space-4);
+}
+
+/* Visualmente oculto mas acessível a leitores de tela */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Garantia de contraste WCAG AA — texto de alto contraste */
+a {
+  color: var(--color-primary);
+}
+
+a:hover {
+  color: var(--color-primary-hover);
+}
+
+/* Mínimo 4.5:1 para texto de corpo garantido por:
+   - Tema escuro: #fafafa sobre #09090b (~16:1)
+   - Tema escuro: #a1a1aa sobre #09090b (~7:1)
+   - Tema claro: #1a1c1c sobre #f9f9f9 (~15:1)
+   - Tema claro: #494552 sobre #f9f9f9 (~7:1)
+*/
+
+/* Movimento reduzido — respeita a preferência do usuário */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Suporte a modo de alto contraste do sistema */
+@media (forced-colors: active) {
+  .task-checkbox {
+    border: 2px solid CanvasText;
+  }
+
+  .task-checkbox:checked {
+    background-color: Highlight;
+    border-color: Highlight;
+  }
+
+  .filter-btn.active {
+    border: 2px solid ButtonText;
+  }
+}
+
+/* Garante tamanho mínimo de alvo interativo (44x44 conforme WCAG) */
+button,
+a,
+input[type="checkbox"]:not(.task-checkbox),
+input[type="radio"] {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Elementos compactos inline podem usar alvos baseados em padding */
+.filter-btn,
+.task-delete-btn,
+.btn-destructive {
+  min-height: auto;
+  padding: var(--space-2) var(--space-4);
+}
